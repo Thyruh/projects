@@ -8,6 +8,6 @@ const (
 
 func main() {
    fmt.Printf("The binary of num variable is: %b\n", num)
-   fmt.Printf("The decimal of num variable is: %d\n", num)
+   fmt.Printf("The decimal of num variable is: %x\n", num)
 }
 
